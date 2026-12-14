@@ -46,9 +46,9 @@ extern uint32_t galileo_analog_read(uint32_t canal);
 #define LIMIAR_FRIO_DECIMOS     200   /* abaixo de 20,0 °C */
 #define LIMIAR_QUENTE_DECIMOS   250   /* a partir de 25,0 °C */
 
-#define UMIDADE_FRIO    25    /* menor que 20 °C */
-#define UMIDADE_MEIO    30    /* de 20 °C a menos de 25 °C */
-#define UMIDADE_QUENTE  35    /* a partir de 25 °C */
+#define UMIDADE_FRIO    20    /* menor que 20 °C */
+#define UMIDADE_MEIO    25    /* de 20 °C a menos de 25 °C */
+#define UMIDADE_QUENTE  30    /* a partir de 25 °C */
 
 /* Margem entre ligar e desligar a bomba (histerese), em % */
 #define MARGEM_DESLIGAR 10
