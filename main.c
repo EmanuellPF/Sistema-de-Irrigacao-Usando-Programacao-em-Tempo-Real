@@ -51,7 +51,7 @@ extern uint32_t galileo_analog_read(uint32_t canal);
 #define UMIDADE_QUENTE  35    /* a partir de 25 °C */
 
 /* Margem entre ligar e desligar a bomba (histerese), em % */
-#define MARGEM_DESLIGAR 20
+#define MARGEM_DESLIGAR 10
 
 /* Tempos */
 #define PERIODO_LEITURA_MS  1000
